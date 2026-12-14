@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0509-fibonacci-number](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -224,9 +225,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0354-russian-doll-envelopes](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0354-russian-doll-envelopes) |
+| [0509-fibonacci-number](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
 |  |
@@ -248,4 +251,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/karthikgudisetti/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
